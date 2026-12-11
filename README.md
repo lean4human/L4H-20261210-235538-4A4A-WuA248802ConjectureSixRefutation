@@ -1,4 +1,4 @@
-# Counterexample to Wu’s sixth conjecture for OEIS A248802
+# Wu’s sixth conjecture for OEIS A248802
 
 ## Original statement
 
@@ -30,7 +30,7 @@ Location: OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjec
 
 Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.
 
-Previous manuscript commit: `e15e5cebd91e0d66ff5f3e8e1930a2506e618309`
+Previous manuscript commit: `3f19f77ff48fac0d0fa1b75e7ca0e427214dffb4`
 
 ## 中文题面
 
