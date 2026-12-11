@@ -24,6 +24,30 @@
           "value": "判定排除前五条猜想的适用范围后，第六条等差数列上指定的最小素因子是否恒成立。"
         }
       },
+      "review": {
+        "boundary_cases": "The conjecture allows zero in the main parameter. In the second and fifth domains the residue tests allow zero, while the third excludes it and the fourth still tests the first three domains.",
+        "correspondence": {
+          "conclusion": "For every natural parameter whose associated index satisfies all five exclusions, the asserted least prime factor is two thousand three hundred eighty-three.",
+          "correspondence": "The quantified natural parameter, locally bound index, five membership predicates, five implications and final natural equality match the mathematical clauses in the frozen manuscript.",
+          "definitions": "The natural least prime factor is taken after adding three to the outer power of two. The outer exponent is the inner power of two plus two.",
+          "hypotheses": "At the same index, all five previous domains are excluded. The second, third and fifth domains retain their parameter residue restrictions and the fourth excludes the first three.",
+          "reviewer": "site-review-z2PVooIdeeHbaGHGZSdvEwUl30Pj-YQR2MX7NPElEQg",
+          "scope": "The target is Wu’s full sixth conjecture. The first five conjectures enter through their coverage domains, and the independent seventh conjecture lies on a different progression.",
+          "source_statement": "Wu’s October 2019 sixth conjecture asserts a universal equality for the least prime factor at each admissible index in the progression with step forty-four and initial index ten."
+        },
+        "dependencies": "The target imports Mathlib for natural arithmetic and the least prime factor. The proof wrapper separately cites the fixed Trureturing theorem.",
+        "domains": "Both the main parameter and the witnesses for coverage range over the natural numbers including zero, with the specified restrictions on the latter.",
+        "evidence": {
+          "audit_sha256": "2d1142b0c09c0293e461197fd3a6be18cbd5231af327560d033b393cb6af4d69",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1dff63bbb9f111d3dc00801f116e7bc9df71a77e1742b0f76d83194096d8b7de"
+        },
+        "nonvacuity": "The fixed Trureturing proof exhibits an index of three thousand four hundred eighty-six outside all five domains, attained by parameter seventy-nine.",
+        "preparer": "site-publication-3ea3530a6e234889b6817b78fbd8d8b91f119417",
+        "reviewer": "site-review-z2PVooIdeeHbaGHGZSdvEwUl30Pj-YQR2MX7NPElEQg",
+        "source_sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8",
+        "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
+      },
       "source": {
         "authors": [
           "Chai Wah Wu"
@@ -34,7 +58,7 @@
         "revision": "3ea3530a6e234889b6817b78fbd8d8b91f119417",
         "sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
     }
   }
