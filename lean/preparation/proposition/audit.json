@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The sequence starts at index zero. The conjecture itself starts at index ten because of its affine index.",
+      "clause": "sequence-definition",
+      "conclusion": "The Lean minimum factor is applied to the same integer with the same placement of both additions and the two exponentiations.",
+      "definitions": "OEIS takes the smallest prime factor of two raised to the sum of two to the index and two, with three added outside the outer power.",
+      "dependencies": "Mathlib supplies the natural least prime factor. The conjecture uses it with a natural index and natural powers.",
+      "hypotheses": "The integer given to the least factor function exceeds one at every natural index, so the usual smallest prime factor is defined.",
+      "nonvacuity": "Each natural index yields an integer greater than one, including the sequence offset at zero.",
+      "quantifiers": "The sequence is defined for every natural index. In the claim its argument is the natural index bound from each quantified parameter.",
+      "scope_and_credit": "Arkadiusz Wesolowski is credited for the OEIS sequence, and Chai Wah Wu is credited for proposing the sixth conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The parameter zero is included in the universal domain and tested against the same five exclusions as other parameters.",
+      "clause": "natural-parameters",
+      "conclusion": "Specializing the conjecture parameter to a natural index uses exactly the progression with step forty-four and initial index ten.",
+      "definitions": "The manuscript explicitly includes zero in the natural numbers, matching the Lean natural number type.",
+      "dependencies": "Natural numbers supply the sequence parameters and the witnesses in all five coverage predicates.",
+      "hypotheses": "Each source clause begins with a nonnegative parameter, with its own further exclusions where stated.",
+      "nonvacuity": "The witness recorded by the fixed upstream theorem is seventy-nine and lies in the natural parameter domain.",
+      "quantifiers": "The conjecture binds every natural n and each affine coverage predicate binds a natural witness independently.",
+      "scope_and_credit": "The natural range comes from Wu’s original sixth conjecture and the five original domains it incorporates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The parameter zero gives index two in the first domain and is included in Lean.",
+      "clause": "coverage-one",
+      "conclusion": "A witness to membership excludes the index under the first negative hypothesis of the sixth conjecture.",
+      "definitions": "The first domain is the arithmetic progression with step ten and initial index two.",
+      "dependencies": "The predicate uses natural multiplication, addition and equality and has no earlier coverage dependency.",
+      "hypotheses": "The first source conjecture restricts its parameter to nonnegative integers and places no further condition on it.",
+      "nonvacuity": "The first domain contains its initial index, and the recorded counterexample index has remainder six modulo ten.",
+      "quantifiers": "The first predicate uses an existential natural witness for the common sequence index.",
+      "scope_and_credit": "The sixth conjecture uses the first conjecture’s domain. Wu’s separate first equality belongs to the first conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Parameter zero supplies index sixteen and qualifies. Parameter one supplies index fifty-two and is omitted from this domain.",
+      "clause": "coverage-two",
+      "conclusion": "The second negative hypothesis excludes the domain defined by both source conditions.",
+      "definitions": "The progression starts at sixteen with step thirty-six and omits parameters with remainder one modulo five.",
+      "dependencies": "Lean natural remainder modulo five exactly expresses the excluded congruence class for a nonnegative parameter.",
+      "hypotheses": "The affine equality and the residue restriction are required jointly for second-domain membership.",
+      "nonvacuity": "There are second-domain members, while the recorded counterexample index already falls outside the unrestricted progression.",
+      "quantifiers": "The second predicate uses an existential natural witness and applies the congruence restriction to that same witness.",
+      "scope_and_credit": "Wu’s second conjecture contributes the coverage condition and separately asserts a value of two hundred seventy-one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Parameter zero is omitted by the residue test. Parameter one supplies an admitted witness at index one hundred six.",
+      "clause": "coverage-three",
+      "conclusion": "The third negative hypothesis reproduces the exclusion of the restricted third domain.",
+      "definitions": "The third progression starts at twenty-two with step eighty-four and omits parameters divisible by five.",
+      "dependencies": "The third predicate uses natural equality and natural remainder modulo five with no other coverage dependency.",
+      "hypotheses": "Membership requires both the affine equality and a nonzero remainder for the witness modulo five.",
+      "nonvacuity": "The third domain admits parameter one, and the recorded counterexample index fails the progression equality itself.",
+      "quantifiers": "The third predicate binds an existential natural witness common to the affine equality and the residue test.",
+      "scope_and_credit": "Wu’s third conjecture provides the third domain and separately proposes the value five hundred twenty-three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At parameter zero the underlying progression gives twenty-six, which is outside the first three domains and remains in the fourth.",
+      "clause": "coverage-four",
+      "conclusion": "Lean’s conjunction of the affine condition and the three negative predicates implements precisely the source’s restricted fourth domain.",
+      "definitions": "The set difference removes exactly the union of the first, second and third domains from the progression of step fifty-eight starting at twenty-six.",
+      "dependencies": "The fourth definition uses the restricted second and third predicates together with the first predicate exactly as defined above.",
+      "hypotheses": "The fourth hypothesis is the negation of membership in that set difference. The definition itself includes all three earlier exclusions.",
+      "nonvacuity": "The fourth domain contains twenty-six. The recorded counterexample already misses the fourth affine progression.",
+      "quantifiers": "A natural witness is quantified for the fourth progression, and each earlier exclusion tests the same sequence index.",
+      "scope_and_credit": "The source separately records a proof of Wu’s fourth equality. The sixth conjecture imports its domain as an exclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Parameter zero admits index six. Parameter two is omitted by its remainder even though it gives an index in the progression.",
+      "clause": "coverage-five",
+      "conclusion": "The fifth negative hypothesis excludes exactly the restricted domain of the fifth conjecture.",
+      "definitions": "The fifth progression starts at six with step one hundred thirty-eight and omits parameters with remainder two modulo five.",
+      "dependencies": "Natural remainder modulo five encodes the source congruence on the parameter of the fifth progression.",
+      "hypotheses": "Fifth-domain membership requires the affine equality and the natural remainder restriction together.",
+      "nonvacuity": "The fifth domain is populated, and the recorded counterexample already misses its underlying affine progression.",
+      "quantifiers": "The fifth predicate quantifies one natural witness and uses that witness in both of its conditions.",
+      "scope_and_credit": "The fifth conjecture supplies one exclusion. Its proposed value of one thousand six hundred sixty-nine is a separate assertion by Wu.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is in scope for the sixth parameter, with the same membership tests applied to its value at index ten.",
+      "clause": "sixth-conjecture",
+      "conclusion": "The consequent is equality with two thousand three hundred eighty-three in both languages and in the frozen Lean proposition.",
+      "definitions": "The affine index and the least factor of the stated double exponential retain the bases, offsets and parentheses of the source.",
+      "dependencies": "The statement uses the five local coverage predicates and Mathlib natural arithmetic and minimum factor.",
+      "hypotheses": "The five implications jointly assume that the same index is absent from every one of the five source domains.",
+      "nonvacuity": "The fixed theorem records parameter seventy-nine at index three thousand four hundred eighty-six satisfying all five exclusions.",
+      "quantifiers": "The statement quantifies over every natural parameter and computes the index from it before imposing the five negative hypotheses.",
+      "scope_and_credit": "Wu is the original proposer. The fixed Trureturing result negates the full quantified claim and credits House for the divisibility progression.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1dff63bbb9f111d3dc00801f116e7bc9df71a77e1742b0f76d83194096d8b7de",
+  "repository": "lean4human/L4H-20261210-235538-4A4A-WuA248802ConjectureSixRefutation",
+  "reviewer_operation": "site-review-z2PVooIdeeHbaGHGZSdvEwUl30Pj-YQR2MX7NPElEQg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original OEIS entry gives the least prime factor definition and a zero-based offset. Wu’s dated sixth conjecture quantifies over every nonnegative parameter, takes the index starting at ten with step forty-four, excludes that same index from each of the first five domains, and asserts equality to two thousand three hundred eighty-three. Both saved translations carry the full assertion and display the same five domain formulas. The frozen manuscript supplies those formulas, the English statement and the corresponding Chinese statement. The Lean declaration preserves each condition, including the residue tests on the witnesses for the second, third and fifth progressions and the nested exclusions in the fourth. The fixed upstream claim has this same content after unfolding the coverage definitions, and the refutation applies to the whole claim.",
+  "source_digest": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8",
+  "target_id": "proposition"
+}

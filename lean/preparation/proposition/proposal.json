@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For each $k\\in\\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$.",
+      "id": "sequence-definition",
+      "lean_fragment": "Nat.minFac (2 ^ (2 ^ k + 2) + 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Take $\\mathbb N=\\{0,1,2,\\ldots\\}$.",
+      "id": "natural-parameters",
+      "lean_fragment": "∀ n : ℕ,\n    let k := 44 * n + 10",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "D_1 &= \\{10m+2 : m\\in\\mathbb N\\}, \\\\",
+      "id": "coverage-one",
+      "lean_fragment": "let coveredOne (k : ℕ) : Prop := ∃ m : ℕ, k = 10 * m + 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "D_2 &= \\{36m+16 : m\\in\\mathbb N,\\ m\\not\\equiv 1\\pmod 5\\}, \\\\",
+      "id": "coverage-two",
+      "lean_fragment": "let coveredTwo (k : ℕ) : Prop := ∃ m : ℕ, k = 36 * m + 16 ∧ m % 5 ≠ 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "D_3 &= \\{84m+22 : m\\in\\mathbb N,\\ m\\not\\equiv 0\\pmod 5\\}, \\\\",
+      "id": "coverage-three",
+      "lean_fragment": "let coveredThree (k : ℕ) : Prop := ∃ m : ℕ, k = 84 * m + 22 ∧ m % 5 ≠ 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "D_4 &= \\{58m+26 : m\\in\\mathbb N\\}\\setminus(D_1\\cup D_2\\cup D_3), \\\\",
+      "id": "coverage-four",
+      "lean_fragment": "let coveredFour (k : ℕ) : Prop :=\n    (∃ m : ℕ, k = 58 * m + 26) ∧ ¬ coveredOne k ∧ ¬ coveredTwo k ∧ ¬ coveredThree k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "D_5 &= \\{138m+6 : m\\in\\mathbb N,\\ m\\not\\equiv 2\\pmod 5\\}.",
+      "id": "coverage-five",
+      "lean_fragment": "let coveredFive (k : ℕ) : Prop := ∃ m : ℕ, k = 138 * m + 6 ∧ m % 5 ≠ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Wu’s sixth conjecture asserts that for every $n\\in\\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.",
+      "id": "sixth-conjecture",
+      "lean_fragment": "∀ n : ℕ,\n    let k := 44 * n + 10\n    ¬ coveredOne k → ¬ coveredTwo k → ¬ coveredThree k → ¬ coveredFour k →\n      ¬ coveredFive k → Nat.minFac (2 ^ (2 ^ k + 2) + 3) = 2383",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3ea3530a6e234889b6817b78fbd8d8b91f119417",
+  "reading": {
+    "en": {
+      "contribution": "The Lean statement formalizes the natural parameters, the five coverage rules and the claimed least-factor equality. A fixed Trureturing theorem supplies a disproof.",
+      "credit": "Chai Wah Wu proposed the sixth conjecture in the OEIS comments on October 21, 2019. Arkadiusz Wesolowski submitted the sequence. The Trureturing refutation credits Matthew House for the divisibility progression used in the counterexample.",
+      "motivation": "Wu conjectured that the least prime factor defining the sequence is two thousand three hundred eighty-three at every index in the progression starting at ten with step forty-four that lies outside the five earlier domains.",
+      "statement": "For each $k\\in\\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$. Wu’s sixth conjecture asserts that for every $n\\in\\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.",
+      "title": "Wu’s sixth conjecture for OEIS A248802"
+    },
+    "zh": {
+      "contribution": "Lean 陈述形式化了自然数参数、五条适用范围及猜想中的最小素因子等式。固定的 Trureturing 定理给出该全称命题的否证。",
+      "credit": "Chai Wah Wu 于二零一九年十月二十一日在 OEIS A248802 的评论中提出第六猜想。该数列由 Arkadiusz Wesolowski 提交。Trureturing 的否证将反例所用的整除等差数列归功于 Matthew House。",
+      "motivation": "吴猜想，沿从十开始、公差为四十四的等差数列，对于处在前五条猜想适用范围之外的每个指标，定义该数列项的最小素因子均为二千三百八十三。",
+      "statement": "对每个 $k\\in\\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\\in\\mathbb N$，若 $44n+10$ 不在前五条猜想的任何适用范围内，则 $a(44n+10)=2383$。",
+      "title": "Chai Wah Wu 的 OEIS A248802 第 6 猜想的反例"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-235538-4A4A-WuA248802ConjectureSixRefutation",
+  "review_scope": {
+    "boundary_cases": "The conjecture allows zero in the main parameter. In the second and fifth domains the residue tests allow zero, while the third excludes it and the fourth still tests the first three domains.",
+    "correspondence": {
+      "conclusion": "For every natural parameter whose associated index satisfies all five exclusions, the asserted least prime factor is two thousand three hundred eighty-three.",
+      "correspondence": "The quantified natural parameter, locally bound index, five membership predicates, five implications and final natural equality match the mathematical clauses in the frozen manuscript.",
+      "definitions": "The natural least prime factor is taken after adding three to the outer power of two. The outer exponent is the inner power of two plus two.",
+      "hypotheses": "At the same index, all five previous domains are excluded. The second, third and fifth domains retain their parameter residue restrictions and the fourth excludes the first three.",
+      "reviewer": "site-review-z2PVooIdeeHbaGHGZSdvEwUl30Pj-YQR2MX7NPElEQg",
+      "scope": "The target is Wu’s full sixth conjecture. The first five conjectures enter through their coverage domains, and the independent seventh conjecture lies on a different progression.",
+      "source_statement": "Wu’s October 2019 sixth conjecture asserts a universal equality for the least prime factor at each admissible index in the progression with step forty-four and initial index ten."
+    },
+    "dependencies": "The target imports Mathlib for natural arithmetic and the least prime factor. The proof wrapper separately cites the fixed Trureturing theorem.",
+    "domains": "Both the main parameter and the witnesses for coverage range over the natural numbers including zero, with the specified restrictions on the latter.",
+    "nonvacuity": "The fixed Trureturing proof exhibits an index of three thousand four hundred eighty-six outside all five domains, attained by parameter seventy-nine.",
+    "preparer": "site-publication-3ea3530a6e234889b6817b78fbd8d8b91f119417",
+    "reviewer": "site-review-z2PVooIdeeHbaGHGZSdvEwUl30Pj-YQR2MX7NPElEQg",
+    "source_sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8",
+    "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Chai Wah Wu"
+    ],
+    "locator": "OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjecture 6 and the domains of Conjectures 1 through 5",
+    "path": "README.md",
+    "prior_credit": "Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.",
+    "revision": "3ea3530a6e234889b6817b78fbd8d8b91f119417",
+    "sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8"
+  },
+  "source_digest": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8",
+  "sources": {
+    "README.md": {
+      "sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let coveredOne (k : ℕ) : Prop := ∃ m : ℕ, k = 10 * m + 2\n  let coveredTwo (k : ℕ) : Prop := ∃ m : ℕ, k = 36 * m + 16 ∧ m % 5 ≠ 1\n  let coveredThree (k : ℕ) : Prop := ∃ m : ℕ, k = 84 * m + 22 ∧ m % 5 ≠ 0\n  let coveredFour (k : ℕ) : Prop :=\n    (∃ m : ℕ, k = 58 * m + 26) ∧ ¬ coveredOne k ∧ ¬ coveredTwo k ∧ ¬ coveredThree k\n  let coveredFive (k : ℕ) : Prop := ∃ m : ℕ, k = 138 * m + 6 ∧ m % 5 ≠ 2\n  ∀ n : ℕ,\n    let k := 44 * n + 10\n    ¬ coveredOne k → ¬ coveredTwo k → ¬ coveredThree k → ¬ coveredFour k →\n      ¬ coveredFive k → Nat.minFac (2 ^ (2 ^ k + 2) + 3) = 2383\n",
+    "state": "preparing",
+    "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
+  },
+  "target_id": "proposition"
+}
