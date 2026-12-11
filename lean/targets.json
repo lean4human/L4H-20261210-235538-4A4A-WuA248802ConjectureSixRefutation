@@ -15,7 +15,7 @@
       "reading": {
         "en": {
           "statement": "For each $k\\in\\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$. Wu’s sixth conjecture asserts that for every $n\\in\\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.",
-          "title": "Counterexample to Wu’s sixth conjecture for OEIS A248802",
+          "title": "Wu’s sixth conjecture for OEIS A248802",
           "value": "Settles whether the proposed least prime factor holds throughout the sixth progression after all five earlier domains are excluded."
         },
         "zh": {
@@ -31,8 +31,8 @@
         "locator": "OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjecture 6 and the domains of Conjectures 1 through 5",
         "path": "README.md",
         "prior_credit": "Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.",
-        "revision": "3f19f77ff48fac0d0fa1b75e7ca0e427214dffb4",
-        "sha256": "cbfd3269cb41b8aae00c99806940c91ac705b47ef6d89621854061a6386e44e6"
+        "revision": "3ea3530a6e234889b6817b78fbd8d8b91f119417",
+        "sha256": "8a1db6cb5916c91364847909b8c91039be78e5e793e4f1985499ff19488b51a8"
       },
       "state": "preparing",
       "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
