@@ -32,6 +32,10 @@ Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew 
 
 Previous manuscript commit: `3f19f77ff48fac0d0fa1b75e7ca0e427214dffb4`
 
+## 中文题名
+
+Chai Wah Wu 的 OEIS A248802 第 6 猜想
+
 ## 中文题面
 
 对每个 $k\in\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\in\mathbb N$，若 $44n+10$ 不在前五条猜想的任何适用范围内，则 $a(44n+10)=2383$。
