@@ -11,8 +11,6 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Original statement
 
     For each $k\in\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$. Wu’s sixth conjecture asserts that for every $n\in\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.
-    
-    Give a counterexample to this assertion.
 
 ## Source or original work
 
@@ -31,3 +29,17 @@ The portal freezes the statement below and registers the exact [Lean target](../
     D_5 &= \{138m+6 : m\in\mathbb N,\ m\not\equiv 2\pmod 5\}.
     \end{aligned}
     $$
+
+## Source attribution
+
+Authors: Chai Wah Wu
+
+Location: OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjecture 6 and the domains of Conjectures 1 through 5
+
+Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.
+
+Previous manuscript commit: `3b44256884c8d63b852516cd857f33d90e6d71c6`
+
+## 中文题面
+
+对每个 $k\in\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\in\mathbb N$，若 $44n+10$ 不属于下列任何一个定义域，则 $a(44n+10)=2383$。
