@@ -14,12 +14,12 @@
       "kind": "open-question",
       "reading": {
         "en": {
-          "statement": "For each $k\\in\\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$. Wu’s sixth conjecture asserts that for every $n\\in\\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.\n\nGive a counterexample to this assertion.",
+          "statement": "For each $k\\in\\mathbb N$, let $a(k)$ be the smallest prime factor of $2^{2^k+2}+3$. Wu’s sixth conjecture asserts that for every $n\\in\\mathbb N$, if $44n+10$ lies outside all five domains below, then $a(44n+10)=2383$.",
           "title": "Counterexample to Wu’s sixth conjecture for OEIS A248802",
           "value": "Settles whether the proposed least prime factor holds throughout the sixth progression after all five earlier domains are excluded."
         },
         "zh": {
-          "statement": "对每个 $k\\in\\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\\in\\mathbb N$，若 $44n+10$ 不属于下列任何一个定义域，则 $a(44n+10)=2383$。\n\n请给出该断言的一个反例。",
+          "statement": "对每个 $k\\in\\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\\in\\mathbb N$，若 $44n+10$ 不属于下列任何一个定义域，则 $a(44n+10)=2383$。",
           "title": "Chai Wah Wu 的 OEIS A248802 第 6 猜想的反例",
           "value": "判定排除前五条猜想的适用范围后，第六条等差数列上指定的最小素因子是否恒成立。"
         }
@@ -31,11 +31,11 @@
         "locator": "OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjecture 6 and the domains of Conjectures 1 through 5",
         "path": "README.md",
         "prior_credit": "Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.",
-        "revision": "3b44256884c8d63b852516cd857f33d90e6d71c6",
-        "sha256": "29dc3efa42803c51581102938e8b94fd8147343ee8e5f5fb473a85ca2fee14da"
+        "revision": "e15e5cebd91e0d66ff5f3e8e1930a2506e618309",
+        "sha256": "826c98a0226cbcb922fe451fd35084564133788e3391a9a284bedaa804ed8711"
       },
       "state": "preparing",
-      "target_digest": "b150974539eb901d6498bd3bba78bfb8845a96f9f7b2d8a5868a3edd37de4fe4"
+      "target_digest": "999c7c5ad8a9e75208add6519b7adf06cef94ecfd8878ed418eae22fc7c7429b"
     }
   }
 }
