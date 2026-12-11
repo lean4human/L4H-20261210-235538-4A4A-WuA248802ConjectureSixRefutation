@@ -30,11 +30,11 @@ Location: OEIS A248802 comments, Wu’s contribution of October 21, 2019, Conjec
 
 Chai Wah Wu proposed the conjecture. The Trureturing refutation credits Matthew House for the divisibility progression used to find the counterexample.
 
-Previous manuscript commit: `3b44256884c8d63b852516cd857f33d90e6d71c6`
+Previous manuscript commit: `e15e5cebd91e0d66ff5f3e8e1930a2506e618309`
 
 ## 中文题面
 
-对每个 $k\in\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\in\mathbb N$，若 $44n+10$ 不属于下列任何一个定义域，则 $a(44n+10)=2383$。
+对每个 $k\in\mathbb N$，令 $a(k)$ 为 $2^{2^k+2}+3$ 的最小素因子。Wu 的第 6 猜想断言，对每个 $n\in\mathbb N$，若 $44n+10$ 不在前五条猜想的任何适用范围内，则 $a(44n+10)=2383$。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
